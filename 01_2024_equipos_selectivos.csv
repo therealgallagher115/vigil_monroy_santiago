@@ -1,0 +1,1030 @@
+tipo_equipo,disciplina,nivel,dependencia,descripcion_dependencia,numero_equipos,hombres_participantes,mujeres_participantes
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",2.0,2.0,3.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",1.0,2.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",1.0,3.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",0.0,0.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",0.0,0.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",1.0,5.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",2.0,5.0,2.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",2.0,15.0,22.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",0.0,0.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",,,
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",0.0,0.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",1.0,1.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",1.0,3.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",2.0,1.0,1.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",2.0,0.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",1.0,0.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",0.0,0.0,0.0
+Selectivo,Atletismo,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,2.0,1.0,1.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",1.0,16.0,0.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",4.0,19.0,19.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",3.0,20.0,4.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",1.0,14.0,0.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",0.0,0.0,1.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",2.0,10.0,4.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",4.0,24.0,16.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",4.0,18.0,19.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",2.0,20.0,15.0
+Selectivo,Basquetbol,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",2.0,14.0,14.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",1.0,4.0,3.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",1.0,4.0,0.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",2.0,14.0,14.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",2.0,16.0,15.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",0.0,0.0,2.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",2.0,14.0,14.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",1.0,14.0,0.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",0.0,0.0,0.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",0.0,0.0,0.0
+Selectivo,Basquetbol,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,0.0,0.0,2.0
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",1.0,19.0,0.0
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",0.0,4.0,0.0
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",0.0,0.0,0.0
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",0.0,5.0,0.0
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Beisbol,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",1.0,4.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",0.0,0.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",1.0,20.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",2.0,20.0,2.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",0.0,0.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",1.0,1.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",1.0,3.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",0.0,1.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",1.0,3.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",1.0,2.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",1.0,2.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",1.0,2.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",1.0,5.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",1.0,3.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",1.0,1.0,0.0
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Boxeo,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Fisico-Constructivismo,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",1.0,1.0,0.0
+Selectivo,Fronton,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",1.0,2.0,0.0
+Selectivo,Fronton,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",1.0,6.0,0.0
+Selectivo,Fronton,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",,,
+Selectivo,Fronton,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Fronton,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Futbol americano (liga juvenil),Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",,,
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",1.0,25.0,0.0
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",1.0,18.0,0.0
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",1.0,25.0,0.0
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",1.0,25.0,0.0
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",0.0,0.0,0.0
+Selectivo,Futbol asociacion,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",1.0,22.0,0.0
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",1.0,34.0,0.0
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",1.0,23.0,0.0
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",1.0,25.0,0.0
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",1.0,29.0,0.0
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Futbol asociacion,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,1.0,29.0,0.0
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",2.0,35.0,13.0
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",2.0,19.0,18.0
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",2.0,15.0,15.0
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",0.0,0.0,0.0
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",1.0,15.0,0.0
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",0.0,0.0,0.0
+Selectivo,Futbol rapido,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",1.0,11.0,0.0
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",1.0,0.0,19.0
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",2.0,15.0,12.0
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",1.0,12.0,0.0
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Futbol rapido,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,2.0,12.0,14.0
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Futbol 7,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",2.0,28.0,19.0
+Selectivo,Hand Ball,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",1.0,0.0,18.0
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Hand Ball,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Judo,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",1.0,1.0,0.0
+Selectivo,Judo,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",0.0,0.0,0.0
+Selectivo,Judo,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",0.0,0.0,0.0
+Selectivo,Judo,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",2.0,9.0,4.0
+Selectivo,Judo,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",0.0,0.0,0.0
+Selectivo,Judo,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",0.0,0.0,0.0
+Selectivo,Judo,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",0.0,0.0,0.0
+Selectivo,Judo,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",0.0,0.0,0.0
+Selectivo,Judo,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",0.0,0.0,0.0
+Selectivo,Judo,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",1.0,0.0,1.0
+Selectivo,Judo,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Judo,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",2.0,2.0,2.0
+Selectivo,Judo,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",1.0,0.0,1.0
+Selectivo,Judo,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Judo,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Judo,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Judo,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Judo,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Judo,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Judo,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Karate,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",1.0,1.0,0.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",1.0,2.0,0.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",0.0,0.0,0.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",0.0,0.0,0.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",2.0,13.0,3.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",1.0,1.0,0.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",0.0,0.0,0.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",1.0,0.0,1.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",2.0,9.0,3.0
+Selectivo,Karate,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",1.0,0.0,1.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Karate,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Karate,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",0.0,1.0,0.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Karate,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Karate,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",2.0,20.0,13.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",0.0,0.0,1.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",0.0,0.0,0.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",0.0,3.0,0.0
+Selectivo,Karate,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,0.0,0.0,4.0
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Levantamiento de pesas,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",1.0,1.0,0.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",1.0,0.0,1.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",0.0,0.0,0.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",1.0,6.0,0.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",2.0,14.0,1.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",0.0,0.0,0.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",0.0,0.0,0.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",1.0,0.0,1.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",0.0,0.0,0.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",0.0,0.0,0.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",2.0,4.0,3.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",2.0,6.0,3.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",1.0,2.0,0.0
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Luchas Asociadas,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",,,
+Selectivo,Natacion,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Natacion,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",2.0,4.0,6.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",2.0,23.0,15.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",2.0,9.0,2.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",2.0,9.0,8.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",2.0,2.0,2.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",1.0,0.0,1.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",2.0,10.0,8.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",2.0,10.0,10.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",2.0,6.0,4.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",0.0,0.0,0.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",2.0,18.0,32.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",2.0,6.0,11.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",2.0,2.0,9.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",1.0,16.0,17.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",2.0,15.0,17.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",2.0,2.0,1.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",1.0,0.0,2.0
+Selectivo,Tae Kwon Do,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",2.0,3.0,2.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",2.0,3.0,0.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",2.0,3.0,1.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",2.0,3.0,2.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",0.0,0.0,0.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",2.0,3.0,0.0
+Selectivo,Ajedrez,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",1.0,1.0,0.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",1.0,3.0,0.0
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Ajedrez,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",0.0,0.0,25.0
+Selectivo,Tochito,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",0.0,0.0,0.0
+Selectivo,Tochito,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",0.0,0.0,30.0
+Selectivo,Tochito,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",0.0,0.0,30.0
+Selectivo,Tochito,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",0.0,0.0,25.0
+Selectivo,Tochito,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",0.0,0.0,0.0
+Selectivo,Tochito,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",1.0,0.0,15.0
+Selectivo,Tochito,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Tochito,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",1.0,17.0,26.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",0.0,0.0,0.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",0.0,0.0,0.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",1.0,13.0,15.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",1.0,11.0,0.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",1.0,11.0,10.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",1.0,12.0,10.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",1.0,14.0,25.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",,,
+Selectivo,Voleibol,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",,,
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",1.0,0.0,10.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",2.0,15.0,15.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",2.0,15.0,15.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",2.0,9.0,10.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",2.0,15.0,15.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",1.0,0.0,16.0
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Voleibol,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 1,"Centro de Estudios Científicos y Tecnológicos no. 1 ""Gonzalo Vázquez Vela""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 2,"Centro de Estudios Científicos y Tecnológicos no. 2 ""Miguel Bernard""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 3,"Centro de Estudios Científicos y Tecnológicos no. 3 ""Estanislao Ramírez Ruiz""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 4,"Centro de Estudios Científicos y Tecnológicos no. 4 ""Lázaro Cárdenas""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 7,"Centro de Estudios Científicos y Tecnológicos no. 7 ""Cuauhtémoc""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 8,"Centro de Estudios Científicos y Tecnológicos no. 8 ""Narciso Bassols""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 9,"Centro de Estudios Científicos y Tecnológicos no. 9 ""Juan de Dios Bátiz""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 10,"Centro de Estudios Científicos y Tecnológicos no. 10 ""Carlos Vallejo Márquez""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 11,"Centro de Estudios Científicos y Tecnológicos no. 11 ""Wilfrido Massieu""",,,
+Selectivo,Softboll,Nivel Medio Superior,CET 1,"Centro de Estudios Tecnológicos no. 1 ""Walter Cross Buchanan""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 6,"Centro de Estudios Científicos y Tecnológicos no. 6 ""Miguel Othón de Mendizábal""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 15,"Centro de Estudios Científicos y Tecnológicos no. 15 ""Diódoro Antúnez Echegaray""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 12,"Centro de Estudios Científicos y Tecnológicos no. 12 ""José María Morelos""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 13,"Centro de Estudios Científicos y Tecnológicos no. 13 ""Ricardo Flores Magón""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 5,"Centro de Estudios Científicos y Tecnológicos no. 5 ""Benito Juárez""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 14,"Centro de Estudios Científicos y Tecnológicos no. 14 ""Luis Enrique Erro""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 16,"Centro de Estudios Científicos y Tecnológicos no. 16 ""Hidalgo""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 17,"Centro de Estudios Científicos y Tecnológicos no. 17 ""León - Guanajuato""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 18,"Centro de Estudios Científicos y Tecnológicos no. 18 ""Zacatecas""",,,
+Selectivo,Softboll,Nivel Medio Superior,CECyT 19,Centro de Estudios Científicos y Tecnológicos No. 19 “Leona Vicario”,,,
+Selectivo,Atletismo,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,2.0,19.0,4.0
+Selectivo,Atletismo,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,1.0,4.0,0.0
+Selectivo,Atletismo,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,2.0,8.0,7.0
+Selectivo,Atletismo,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,1.0,1.0,0.0
+Selectivo,Atletismo,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,2.0,15.0,16.0
+Selectivo,Atletismo,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,2.0,8.0,1.0
+Selectivo,Atletismo,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,2.0,5.0,14.0
+Selectivo,Atletismo,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,2.0,4.0,6.0
+Selectivo,Atletismo,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,2.0,9.0,11.0
+Selectivo,Atletismo,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,2.0,10.0,2.0
+Selectivo,Atletismo,Nivel Superior,ESCOM,Escuela Superior de Cómputo,2.0,3.0,1.0
+Selectivo,Atletismo,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",2.0,34.0,15.0
+Selectivo,Atletismo,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,1.0,0.0,3.0
+Selectivo,Atletismo,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,2.0,8.0,2.0
+Selectivo,Atletismo,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Atletismo,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Atletismo,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Atletismo,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Atletismo,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Atletismo,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,2.0,4.0,1.0
+Selectivo,Atletismo,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,,,
+Selectivo,Atletismo,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,1.0,1.0,0.0
+Selectivo,Atletismo,Nivel Superior,ESM,Escuela Superior de Medicina,2.0,8.0,7.0
+Selectivo,Atletismo,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,2.0,4.0,5.0
+Selectivo,Atletismo,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,1.0,2.0,1.0
+Selectivo,Atletismo,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,1.0,2.0,5.0
+Selectivo,Atletismo,Nivel Superior,ENBA,Escuela Nacionald e Biblioteconomica,2.0,4.0,6.0
+Selectivo,Atletismo,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,2.0,6.0,11.0
+Selectivo,Atletismo,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,2.0,2.0,1.0
+Selectivo,Atletismo,Nivel Superior,ESE,Escuela Superior de Economía,2.0,6.0,4.0
+Selectivo,Atletismo,Nivel Superior,EST,Escuela Superior de Turismo,,,
+Selectivo,Basquetbol,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,2.0,18.0,16.0
+Selectivo,Basquetbol,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,2.0,20.0,16.0
+Selectivo,Basquetbol,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,4.0,22.0,14.0
+Selectivo,Basquetbol,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,2.0,18.0,12.0
+Selectivo,Basquetbol,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,2.0,16.0,12.0
+Selectivo,Basquetbol,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,2.0,18.0,14.0
+Selectivo,Basquetbol,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,2.0,16.0,16.0
+Selectivo,Basquetbol,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Basquetbol,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,2.0,16.0,4.0
+Selectivo,Basquetbol,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,2.0,16.0,18.0
+Selectivo,Basquetbol,Nivel Superior,ESCOM,Escuela Superior de Cómputo,2.0,18.0,12.0
+Selectivo,Basquetbol,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",4.0,21.0,21.0
+Selectivo,Basquetbol,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,2.0,12.0,16.0
+Selectivo,Basquetbol,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,4.0,22.0,22.0
+Selectivo,Basquetbol,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",2.0,16.0,16.0
+Selectivo,Basquetbol,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Basquetbol,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Basquetbol,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Basquetbol,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Basquetbol,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,2.0,18.0,16.0
+Selectivo,Basquetbol,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,2.0,22.0,18.0
+Selectivo,Basquetbol,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,1.0,2.0,12.0
+Selectivo,Basquetbol,Nivel Superior,ESM,Escuela Superior de Medicina,2.0,14.0,14.0
+Selectivo,Basquetbol,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,1.0,0.0,12.0
+Selectivo,Basquetbol,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,2.0,12.0,14.0
+Selectivo,Basquetbol,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,0.0,0.0,2.0
+sin dato,Basquetbol,Nivel Superior,ENBA,Escuela Nacional de Biblioteconomia,0.0,0.0,2.0
+Selectivo,Basquetbol,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,2.0,18.0,20.0
+Selectivo,Basquetbol,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,2.0,12.0,16.0
+Selectivo,Basquetbol,Nivel Superior,ESE,Escuela Superior de Economía,1.0,16.0,0.0
+Selectivo,Basquetbol,Nivel Superior,EST,Escuela Superior de Turismo,1.0,12.0,0.0
+Selectivo,Beisbol,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,1.0,24.0,0.0
+Selectivo,Beisbol,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,1.0,18.0,0.0
+Selectivo,Beisbol,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,0.0,1.0,0.0
+Selectivo,Beisbol,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,1.0,22.0,0.0
+Selectivo,Beisbol,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,2.0,20.0,0.0
+Selectivo,Beisbol,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,,,
+Selectivo,Beisbol,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,0.0,1.0,0.0
+Selectivo,Beisbol,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Beisbol,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,1.0,21.0,0.0
+Selectivo,Beisbol,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,,,
+Selectivo,Beisbol,Nivel Superior,ESCOM,Escuela Superior de Cómputo,,,
+Selectivo,Beisbol,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",1.0,22.0,0.0
+Selectivo,Beisbol,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,,,
+Selectivo,Beisbol,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,1.0,17.0,0.0
+Selectivo,Beisbol,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Beisbol,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Beisbol,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Beisbol,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Beisbol,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Beisbol,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,
+Selectivo,Beisbol,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,1.0,12.0,0.0
+Selectivo,Beisbol,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,,,
+Selectivo,Beisbol,Nivel Superior,ESM,Escuela Superior de Medicina,1.0,23.0,0.0
+Selectivo,Beisbol,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Beisbol,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Beisbol,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,,,
+Selectivo,Beisbol,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,2.0,25.0,15.0
+Selectivo,Beisbol,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,1.0,17.0,0.0
+Selectivo,Beisbol,Nivel Superior,ESE,Escuela Superior de Economía,,,
+Selectivo,Beisbol,Nivel Superior,EST,Escuela Superior de Turismo,,,
+Selectivo,Boxeo,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,2.0,6.0,23.0
+Selectivo,Boxeo,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,1.0,0.0,1.0
+Selectivo,Boxeo,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,1.0,5.0,2.0
+Selectivo,Boxeo,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,1.0,0.0,1.0
+Selectivo,Boxeo,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,2.0,1.0,8.0
+Selectivo,Boxeo,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,,,
+Selectivo,Boxeo,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,1.0,0.0,1.0
+Selectivo,Boxeo,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,1.0,1.0,0.0
+Selectivo,Boxeo,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,2.0,1.0,2.0
+Selectivo,Boxeo,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,2.0,1.0,5.0
+Selectivo,Boxeo,Nivel Superior,ESCOM,Escuela Superior de Cómputo,,,
+Selectivo,Boxeo,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",2.0,9.0,20.0
+Selectivo,Boxeo,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,1.0,0.0,3.0
+Selectivo,Boxeo,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,,,
+Selectivo,Boxeo,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Boxeo,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Boxeo,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Boxeo,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Boxeo,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Boxeo,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,
+Selectivo,Boxeo,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,1.0,2.0,1.0
+Selectivo,Boxeo,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,1.0,0.0,3.0
+Selectivo,Boxeo,Nivel Superior,ESM,Escuela Superior de Medicina,1.0,1.0,0.0
+Selectivo,Boxeo,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Boxeo,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Boxeo,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,2.0,5.0,1.0
+Selectivo,Boxeo,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,,,
+Selectivo,Boxeo,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,2.0,2.0,15.0
+Selectivo,Boxeo,Nivel Superior,ESE,Escuela Superior de Economía,2.0,4.0,7.0
+Selectivo,Boxeo,Nivel Superior,EST,Escuela Superior de Turismo,1.0,1.0,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,,,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,,,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,,,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,,,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,,,1.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESCOM,Escuela Superior de Cómputo,,,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,,,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,,,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESM,Escuela Superior de Medicina,,,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,,,0.0
+Selectivo,Fisico-Constructivismo,Nivel Superior,ESE,Escuela Superior de Economía,,,
+Selectivo,Fisico-Constructivismo,Nivel Superior,EST,Escuela Superior de Turismo,,,
+Selectivo,Fronton,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,1.0,10.0,0.0
+Selectivo,Fronton,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,,,
+Selectivo,Fronton,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,1.0,1.0,0.0
+Selectivo,Fronton,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,,,
+Selectivo,Fronton,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,,,
+Selectivo,Fronton,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,1.0,3.0,0.0
+Selectivo,Fronton,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,,,
+Selectivo,Fronton,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Fronton,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,1.0,4.0,0.0
+Selectivo,Fronton,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,2.0,2.0,1.0
+Selectivo,Fronton,Nivel Superior,ESCOM,Escuela Superior de Cómputo,1.0,1.0,0.0
+Selectivo,Fronton,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",,,
+Selectivo,Fronton,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,,,
+Selectivo,Fronton,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,1.0,9.0,0.0
+Selectivo,Fronton,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",1.0,2.0,0.0
+Selectivo,Fronton,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Fronton,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Fronton,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Fronton,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Fronton,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,1.0,2.0,0.0
+Selectivo,Fronton,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,1.0,1.0,0.0
+Selectivo,Fronton,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,,,
+Selectivo,Fronton,Nivel Superior,ESM,Escuela Superior de Medicina,1.0,1.0,0.0
+Selectivo,Fronton,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Fronton,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Fronton,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,,,
+Selectivo,Fronton,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,,,
+Selectivo,Fronton,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,1.0,1.0,0.0
+Selectivo,Fronton,Nivel Superior,ESE,Escuela Superior de Economía,,,
+Selectivo,Fronton,Nivel Superior,EST,Escuela Superior de Turismo,,,
+Selectivo,Futbol asociacion,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,1.0,16.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,1.0,24.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,1.0,43.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,1.0,26.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,1.0,19.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,1.0,17.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,1.0,24.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Futbol asociacion,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,1.0,25.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,1.0,21.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESCOM,Escuela Superior de Cómputo,1.0,14.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",1.0,30.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,,,
+Selectivo,Futbol asociacion,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,1.0,17.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Futbol asociacion,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Futbol asociacion,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Futbol asociacion,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Futbol asociacion,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Futbol asociacion,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,1.0,20.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,1.0,17.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,,,
+Selectivo,Futbol asociacion,Nivel Superior,ESM,Escuela Superior de Medicina,,,
+Selectivo,Futbol asociacion,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Futbol asociacion,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Futbol asociacion,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,1.0,24.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,1.0,13.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,1.0,25.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,ESE,Escuela Superior de Economía,1.0,17.0,0.0
+Selectivo,Futbol asociacion,Nivel Superior,EST,Escuela Superior de Turismo,1.0,25.0,0.0
+Selectivo,Futbol rapido,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,1.0,2.0,12.0
+Selectivo,Futbol rapido,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,,,
+Selectivo,Futbol rapido,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,2.0,12.0,12.0
+Selectivo,Futbol rapido,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,2.0,9.0,20.0
+Selectivo,Futbol rapido,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,4.0,26.0,23.0
+Selectivo,Futbol rapido,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,2.0,15.0,10.0
+Selectivo,Futbol rapido,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,1.0,15.0,2.0
+Selectivo,Futbol rapido,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,2.0,13.0,20.0
+Selectivo,Futbol rapido,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,2.0,19.0,10.0
+Selectivo,Futbol rapido,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,2.0,12.0,10.0
+Selectivo,Futbol rapido,Nivel Superior,ESCOM,Escuela Superior de Cómputo,1.0,2.0,10.0
+Selectivo,Futbol rapido,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",3.0,33.0,20.0
+Selectivo,Futbol rapido,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,1.0,6.0,2.0
+Selectivo,Futbol rapido,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,2.0,9.0,10.0
+Selectivo,Futbol rapido,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Futbol rapido,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Futbol rapido,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Futbol rapido,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Futbol rapido,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Futbol rapido,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,1.0,0.0,15.0
+Selectivo,Futbol rapido,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,2.0,18.0,10.0
+Selectivo,Futbol rapido,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,1.0,0.0,12.0
+Selectivo,Futbol rapido,Nivel Superior,ESM,Escuela Superior de Medicina,2.0,12.0,16.0
+Selectivo,Futbol rapido,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,1.0,0.0,14.0
+Selectivo,Futbol rapido,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,2.0,12.0,10.0
+Selectivo,Futbol rapido,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,,,
+sin dato,Futbol rapido,Nivel Superior,ENBA,Escuela Nacional de Biblioteconomia,0.0,2.0,0.0
+Selectivo,Futbol rapido,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,2.0,32.0,18.0
+Selectivo,Futbol rapido,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,2.0,19.0,23.0
+Selectivo,Futbol rapido,Nivel Superior,ESE,Escuela Superior de Economía,2.0,16.0,12.0
+Selectivo,Futbol rapido,Nivel Superior,EST,Escuela Superior de Turismo,0.0,0.0,1.0
+Selectivo,Futbol 7,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,,,
+Selectivo,Futbol 7,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,,,
+Selectivo,Futbol 7,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,,,
+Selectivo,Futbol 7,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,,,
+Selectivo,Futbol 7,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,,,
+Selectivo,Futbol 7,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,,,
+Selectivo,Futbol 7,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,,,
+Selectivo,Futbol 7,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Futbol 7,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,,,
+Selectivo,Futbol 7,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,,,
+Selectivo,Futbol 7,Nivel Superior,ESCOM,Escuela Superior de Cómputo,,,
+Selectivo,Futbol 7,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",,,
+Selectivo,Futbol 7,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,,,
+Selectivo,Futbol 7,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,,,
+Selectivo,Futbol 7,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Futbol 7,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Futbol 7,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Futbol 7,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Futbol 7,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Futbol 7,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,
+Selectivo,Futbol 7,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,,,
+Selectivo,Futbol 7,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,,,
+Selectivo,Futbol 7,Nivel Superior,ESM,Escuela Superior de Medicina,,,
+Selectivo,Futbol 7,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Futbol 7,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Futbol 7,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,,,
+Selectivo,Futbol 7,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,,,
+Selectivo,Futbol 7,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,,,
+Selectivo,Futbol 7,Nivel Superior,ESE,Escuela Superior de Economía,,,
+Selectivo,Futbol 7,Nivel Superior,EST,Escuela Superior de Turismo,,,
+Selectivo,Hand Ball,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,1.0,2.0,0.0
+Selectivo,Hand Ball,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,0.0,3.0,0.0
+Selectivo,Hand Ball,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,0.0,2.0,0.0
+Selectivo,Hand Ball,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,,,
+Selectivo,Hand Ball,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,,,
+Selectivo,Hand Ball,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,0.0,1.0,0.0
+Selectivo,Hand Ball,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,,,
+Selectivo,Hand Ball,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Hand Ball,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,,,
+Selectivo,Hand Ball,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,,,
+Selectivo,Hand Ball,Nivel Superior,ESCOM,Escuela Superior de Cómputo,0.0,2.0,0.0
+Selectivo,Hand Ball,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",0.0,1.0,0.0
+Selectivo,Hand Ball,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,,,
+Selectivo,Hand Ball,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,,,
+Selectivo,Hand Ball,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Hand Ball,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Hand Ball,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Hand Ball,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Hand Ball,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Hand Ball,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,
+Selectivo,Hand Ball,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,0.0,1.0,0.0
+Selectivo,Hand Ball,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,,,
+Selectivo,Hand Ball,Nivel Superior,ESM,Escuela Superior de Medicina,0.0,1.0,0.0
+Selectivo,Hand Ball,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Hand Ball,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Hand Ball,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,,,
+Selectivo,Hand Ball,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,0.0,2.0,0.0
+Selectivo,Hand Ball,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,,,
+Selectivo,Hand Ball,Nivel Superior,ESE,Escuela Superior de Economía,0.0,1.0,0.0
+Selectivo,Hand Ball,Nivel Superior,EST,Escuela Superior de Turismo,,,
+Selectivo,Judo,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,1.0,8.0,0.0
+Selectivo,Judo,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,0.0,1.0,0.0
+Selectivo,Judo,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,1.0,1.0,0.0
+Selectivo,Judo,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,1.0,0.0,1.0
+Selectivo,Judo,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,,,
+Selectivo,Judo,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,,,
+Selectivo,Judo,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,1.0,1.0,0.0
+Selectivo,Judo,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Judo,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,2.0,3.0,1.0
+Selectivo,Judo,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,1.0,1.0,0.0
+Selectivo,Judo,Nivel Superior,ESCOM,Escuela Superior de Cómputo,1.0,0.0,2.0
+Selectivo,Judo,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",,,
+Selectivo,Judo,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,2.0,3.0,1.0
+Selectivo,Judo,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,1.0,2.0,0.0
+Selectivo,Judo,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Judo,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Judo,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Judo,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+sin dato,Judo,Nivel Superior,UPIIT,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Tlaxcala",1.0,1.0,0.0
+Selectivo,Judo,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Judo,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,
+Selectivo,Judo,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,0.0,1.0,0.0
+Selectivo,Judo,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,,,
+Selectivo,Judo,Nivel Superior,ESM,Escuela Superior de Medicina,,,
+Selectivo,Judo,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Judo,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Judo,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,,,
+Selectivo,Judo,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,,,
+Selectivo,Judo,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,1.0,8.0,0.0
+Selectivo,Judo,Nivel Superior,ESE,Escuela Superior de Economía,,,
+Selectivo,Judo,Nivel Superior,EST,Escuela Superior de Turismo,,,
+Selectivo,Karate,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,2.0,10.0,3.0
+Selectivo,Karate,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,,,
+Selectivo,Karate,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,2.0,11.0,1.0
+Selectivo,Karate,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,1.0,2.0,0.0
+Selectivo,Karate,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,1.0,3.0,4.0
+Selectivo,Karate,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,1.0,0.0,4.0
+Selectivo,Karate,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,,,
+Selectivo,Karate,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Karate,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,2.0,5.0,1.0
+Selectivo,Karate,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,,,
+Selectivo,Karate,Nivel Superior,ESCOM,Escuela Superior de Cómputo,1.0,2.0,0.0
+Selectivo,Karate,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",2.0,9.0,5.0
+Selectivo,Karate,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,,,
+Selectivo,Karate,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,1.0,3.0,0.0
+Selectivo,Karate,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Karate,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Karate,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Karate,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Karate,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Karate,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,
+Selectivo,Karate,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,0.0,2.0,0.0
+Selectivo,Karate,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,2.0,3.0,3.0
+Selectivo,Karate,Nivel Superior,ESM,Escuela Superior de Medicina,1.0,0.0,3.0
+Selectivo,Karate,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Karate,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Karate,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,1.0,2.0,1.0
+Selectivo,Karate,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,2.0,5.0,4.0
+Selectivo,Karate,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,2.0,3.0,2.0
+Selectivo,Karate,Nivel Superior,ESE,Escuela Superior de Economía,,,
+Selectivo,Karate,Nivel Superior,EST,Escuela Superior de Turismo,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,0.0,3.0,0.0
+Selectivo,Levantamiento de pesas,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,0.0,1.0,0.0
+Selectivo,Levantamiento de pesas,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESCOM,Escuela Superior de Cómputo,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",,,
+Selectivo,Levantamiento de pesas,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,0.0,0.0,1.0
+Selectivo,Levantamiento de pesas,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Levantamiento de pesas,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",0.0,0.0,1.0
+Selectivo,Levantamiento de pesas,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Levantamiento de pesas,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Levantamiento de pesas,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Levantamiento de pesas,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,0.0,2.0,0.0
+Selectivo,Levantamiento de pesas,Nivel Superior,ESM,Escuela Superior de Medicina,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,,,
+Selectivo,Levantamiento de pesas,Nivel Superior,ESE,Escuela Superior de Economía,0.0,0.0,2.0
+Selectivo,Levantamiento de pesas,Nivel Superior,EST,Escuela Superior de Turismo,0.0,0.0,1.0
+Selectivo,Luchas Asociadas,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,2.0,26.0,1.0
+Selectivo,Luchas Asociadas,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,,,
+Selectivo,Luchas Asociadas,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,1.0,5.0,0.0
+Selectivo,Luchas Asociadas,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,,,
+Selectivo,Luchas Asociadas,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,2.0,4.0,0.0
+Selectivo,Luchas Asociadas,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,1.0,1.0,0.0
+Selectivo,Luchas Asociadas,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,,,
+Selectivo,Luchas Asociadas,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Luchas Asociadas,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,1.0,3.0,0.0
+Selectivo,Luchas Asociadas,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,1.0,7.0,0.0
+Selectivo,Luchas Asociadas,Nivel Superior,ESCOM,Escuela Superior de Cómputo,1.0,0.0,1.0
+Selectivo,Luchas Asociadas,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",1.0,16.0,1.0
+Selectivo,Luchas Asociadas,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,1.0,0.0,1.0
+Selectivo,Luchas Asociadas,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,1.0,6.0,0.0
+Selectivo,Luchas Asociadas,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Luchas Asociadas,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Luchas Asociadas,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Luchas Asociadas,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Luchas Asociadas,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Luchas Asociadas,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,1.0,5.0,0.0
+Selectivo,Luchas Asociadas,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,,,
+Selectivo,Luchas Asociadas,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,2.0,6.0,4.0
+Selectivo,Luchas Asociadas,Nivel Superior,ESM,Escuela Superior de Medicina,,,
+Selectivo,Luchas Asociadas,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Luchas Asociadas,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Luchas Asociadas,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,,,
+Selectivo,Luchas Asociadas,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,,,
+Selectivo,Luchas Asociadas,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,1.0,0.0,1.0
+Selectivo,Luchas Asociadas,Nivel Superior,ESE,Escuela Superior de Economía,,,
+Selectivo,Luchas Asociadas,Nivel Superior,EST,Escuela Superior de Turismo,1.0,1.0,0.0
+Selectivo,Natacion,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,,,
+Selectivo,Natacion,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,,,
+Selectivo,Natacion,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,,,
+Selectivo,Natacion,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,,,
+Selectivo,Natacion,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,,,
+Selectivo,Natacion,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,,,
+Selectivo,Natacion,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,,,
+Selectivo,Natacion,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Natacion,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,,,
+Selectivo,Natacion,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,,,
+Selectivo,Natacion,Nivel Superior,ESCOM,Escuela Superior de Cómputo,,,
+Selectivo,Natacion,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",,,
+Selectivo,Natacion,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,,,
+Selectivo,Natacion,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,,,
+Selectivo,Natacion,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Natacion,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Natacion,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Natacion,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Natacion,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Natacion,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,
+Selectivo,Natacion,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,,,
+Selectivo,Natacion,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,,,
+Selectivo,Natacion,Nivel Superior,ESM,Escuela Superior de Medicina,,,
+Selectivo,Natacion,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Natacion,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Natacion,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,,,
+Selectivo,Natacion,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,,,
+Selectivo,Natacion,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,,,
+Selectivo,Natacion,Nivel Superior,ESE,Escuela Superior de Economía,,,
+Selectivo,Natacion,Nivel Superior,EST,Escuela Superior de Turismo,,,
+Selectivo,Tae Kwon Do,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,2.0,18.0,8.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,2.0,2.0,1.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,2.0,31.0,13.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,2.0,7.0,2.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,2.0,9.0,8.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,2.0,12.0,5.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,1.0,1.0,1.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,1.0,0.0,2.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,2.0,3.0,12.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,2.0,6.0,7.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESCOM,Escuela Superior de Cómputo,2.0,3.0,3.0
+Selectivo,Tae Kwon Do,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",2.0,24.0,19.0
+Selectivo,Tae Kwon Do,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,2.0,2.0,8.0
+Selectivo,Tae Kwon Do,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,1.0,8.0,0.0
+Selectivo,Tae Kwon Do,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",1.0,4.0,0.0
+Selectivo,Tae Kwon Do,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Tae Kwon Do,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Tae Kwon Do,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+sin dato,Tae Kwon Do,Nivel Superior,UPIIT,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Tlaxcala",2.0,14.0,2.0
+Selectivo,Tae Kwon Do,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Tae Kwon Do,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,1.0,3.0,0.0
+Selectivo,Tae Kwon Do,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,2.0,2.0,2.0
+Selectivo,Tae Kwon Do,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,2.0,2.0,2.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESM,Escuela Superior de Medicina,2.0,6.0,9.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,2.0,2.0,15.0
+Selectivo,Tae Kwon Do,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,2.0,2.0,5.0
+Selectivo,Tae Kwon Do,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,2.0,6.0,9.0
+Selectivo,Tae Kwon Do,Nivel Superior,ENBA,ESCULA NACIONA DE BIBLIOTECONOMIA,2.0,2.0,2.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,2.0,6.0,16.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,2.0,11.0,19.0
+Selectivo,Tae Kwon Do,Nivel Superior,ESE,Escuela Superior de Economía,2.0,6.0,2.0
+Selectivo,Tae Kwon Do,Nivel Superior,EST,Escuela Superior de Turismo,2.0,3.0,9.0
+Selectivo,Ajedrez,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,2.0,4.0,3.0
+Selectivo,Ajedrez,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,,,
+Selectivo,Ajedrez,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,1.0,3.0,0.0
+Selectivo,Ajedrez,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,1.0,2.0,0.0
+Selectivo,Ajedrez,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,,,
+Selectivo,Ajedrez,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,,,
+Selectivo,Ajedrez,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+Selectivo,Ajedrez,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,2.0,3.0,2.0
+Selectivo,Ajedrez,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,2.0,5.0,5.0
+Selectivo,Ajedrez,Nivel Superior,ESCOM,Escuela Superior de Cómputo,2.0,3.0,2.0
+Selectivo,Ajedrez,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,,,
+Selectivo,Ajedrez,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,1.0,5.0,0.0
+Selectivo,Ajedrez,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Ajedrez,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",2.0,2.0,2.0
+Selectivo,Ajedrez,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Ajedrez,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Ajedrez,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,
+Selectivo,Ajedrez,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,2.0,1.0,1.0
+Selectivo,Ajedrez,Nivel Superior,ESM,Escuela Superior de Medicina,1.0,3.0,0.0
+Selectivo,Ajedrez,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+Selectivo,Ajedrez,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,,,
+sin dato,Ajedrez,Nivel Superior,ENBA,Escuela Nacional de Biblioteconomia,2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,2.0,3.0,3.0
+Selectivo,Ajedrez,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,2.0,3.0,1.0
+Selectivo,Ajedrez,Nivel Superior,ESE,Escuela Superior de Economía,0.0,0.0,0.0
+Selectivo,Ajedrez,Nivel Superior,EST,Escuela Superior de Turismo,2.0,1.0,2.0
+Selectivo,Tochito,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,3.0,34.0,13.0
+Selectivo,Tochito,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,2.0,14.0,15.0
+Selectivo,Tochito,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,0.0,0.0,1.0
+Selectivo,Tochito,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,0.0,1.0,0.0
+Selectivo,Tochito,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,2.0,15.0,17.0
+Selectivo,Tochito,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,2.0,15.0,15.0
+Selectivo,Tochito,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,,,
+Selectivo,Tochito,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,0.0,2.0,0.0
+Selectivo,Tochito,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,2.0,15.0,17.0
+Selectivo,Tochito,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,2.0,15.0,14.0
+Selectivo,Tochito,Nivel Superior,ESCOM,Escuela Superior de Cómputo,,,
+Selectivo,Tochito,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",2.0,36.0,32.0
+Selectivo,Tochito,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,2.0,15.0,14.0
+Selectivo,Tochito,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,1.0,15.0,15.0
+Selectivo,Tochito,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Tochito,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Tochito,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Tochito,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+sin dato,Tochito,Nivel Superior,UPIIT,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Tlaxcala",1.0,15.0,0.0
+Selectivo,Tochito,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Tochito,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,
+Selectivo,Tochito,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,2.0,12.0,14.0
+Selectivo,Tochito,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,0.0,0.0,4.0
+Selectivo,Tochito,Nivel Superior,ESM,Escuela Superior de Medicina,,,
+Selectivo,Tochito,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,2.0,13.0,12.0
+Selectivo,Tochito,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+Selectivo,Tochito,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,0.0,2.0,2.0
+Selectivo,Tochito,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,3.0,23.0,40.0
+Selectivo,Tochito,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,2.0,19.0,17.0
+Selectivo,Tochito,Nivel Superior,ESE,Escuela Superior de Economía,1.0,4.0,30.0
+Selectivo,Tochito,Nivel Superior,EST,Escuela Superior de Turismo,2.0,15.0,28.0
+Selectivo,Voleibol,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,2.0,15.0,12.0
+Selectivo,Voleibol,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,0.0,2.0,0.0
+Selectivo,Voleibol,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,3.0,17.0,1.0
+Selectivo,Voleibol,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,0.0,2.0,0.0
+Selectivo,Voleibol,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,5.0,20.0,18.0
+Selectivo,Voleibol,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,2.0,15.0,14.0
+Selectivo,Voleibol,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,2.0,17.0,17.0
+Selectivo,Voleibol,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,0.0,0.0,2.0
+Selectivo,Voleibol,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,2.0,17.0,15.0
+Selectivo,Voleibol,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,2.0,11.0,8.0
+Selectivo,Voleibol,Nivel Superior,ESCOM,Escuela Superior de Cómputo,1.0,15.0,0.0
+Selectivo,Voleibol,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",3.0,14.0,21.0
+Selectivo,Voleibol,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,2.0,14.0,16.0
+Selectivo,Voleibol,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,2.0,19.0,12.0
+Selectivo,Voleibol,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+Selectivo,Voleibol,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+Selectivo,Voleibol,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+Selectivo,Voleibol,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+Selectivo,Voleibol,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+Selectivo,Voleibol,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,0.0,0.0,2.0
+Selectivo,Voleibol,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,0.0,2.0,0.0
+Selectivo,Voleibol,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,0.0,0.0,2.0
+Selectivo,Voleibol,Nivel Superior,ESM,Escuela Superior de Medicina,2.0,14.0,14.0
+Selectivo,Voleibol,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,2.0,11.0,11.0
+Selectivo,Voleibol,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,0.0,2.0,1.0
+Selectivo,Voleibol,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,0.0,0.0,2.0
+Selectivo,Voleibol,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,2.0,13.0,15.0
+Selectivo,Voleibol,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,2.0,15.0,14.0
+Selectivo,Voleibol,Nivel Superior,ESE,Escuela Superior de Economía,2.0,13.0,11.0
+Selectivo,Voleibol,Nivel Superior,EST,Escuela Superior de Turismo,2.0,14.0,15.0
+sin dato,Softbol,Nivel Superior,ESIME Zacatenco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Zacatenco,0.0,0.0,2.0
+sin dato,Softbol,Nivel Superior,ESIME Culhuacán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Culhuacán,,,
+sin dato,Softbol,Nivel Superior,ESIME Azcapotzalco,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Azcapotzalco,,,
+sin dato,Softbol,Nivel Superior,ESIME Ticomán,Escuela Superior de Ingeniería Mecánica y Eléctrica Unidad Ticomán,,,
+sin dato,Softbol,Nivel Superior,ESIA Zacatenco,Escuela Superior de Ingeniería y Arquitectura Unidad Zacatenco,1.0,0.0,2.0
+sin dato,Softbol,Nivel Superior,ESIA Tecamachalco,Escuela Superior de Ingeniería y Arquitectura Unidad Tecamachalco,,,
+sin dato,Softbol,Nivel Superior,ESIA Ticomán,Escuela Superior de Ingeniería y Arquitectura Unidad Ticomán,,,
+sin dato,Softbol,Nivel Superior,ESIT,Escuela Superior de Ingeniería Textil,,,
+sin dato,Softbol,Nivel Superior,ESIQIE,Escuela Superior de Ingeniería Química e Industrias Extractivas,,,
+sin dato,Softbol,Nivel Superior,ESFM,Escuela Superior de Física y Matemáticas,,,
+sin dato,Softbol,Nivel Superior,ESCOM,Escuela Superior de Cómputo,,,
+sin dato,Softbol,Nivel Superior,UPIICSA,"Unidad Profesional Interdisciplinaria de Ingeniería, Ciencias Sociales Y Administrativas",,,
+sin dato,Softbol,Nivel Superior,UPIBI,Unidad Profesional Interdisciplinaria de Biotecnología,0.0,0.0,1.0
+sin dato,Softbol,Nivel Superior,UPIITA,Unidad Profesional Interdisciplinaria en Ingeniería Y Tecnologías Avanzadas,,,
+sin dato,Softbol,Nivel Superior,UPIIG,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Guanajuato",,,
+sin dato,Softbol,Nivel Superior,UPIIZ,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Zacatecas",,,
+sin dato,Softbol,Nivel Superior,UPIH,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Hidalgo",,,
+sin dato,Softbol,Nivel Superior,UPIIP,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Palenque",,,
+sin dato,Softbol,Nivel Superior,UPIIC,"Unidad Profesional Interdisciplinaria de Ingeniería, Campus Coahuila",,,
+sin dato,Softbol,Nivel Superior,UPIEM,Unidad Profesional Interdisciplinaria de Energía Y Movilidad,,,
+sin dato,Softbol,Nivel Superior,ENMH,Escuela Nacional de Medicina y Homeopatía,,,
+sin dato,Softbol,Nivel Superior,ENCB,Escuela Nacional de Ciencias Biológicas,0.0,0.0,1.0
+sin dato,Softbol,Nivel Superior,ESM,Escuela Superior de Medicina,,,
+sin dato,Softbol,Nivel Superior,ESEO,Escuela Superior de Enfermería y Obstetricia,,,
+sin dato,Softbol,Nivel Superior,CICS Milpa Alta,Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta,,,
+sin dato,Softbol,Nivel Superior,CICS Santo Tomás,Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás,0.0,0.0,1.0
+sin dato,Softbol,Nivel Superior,ENBA,Escuela Nacional de Biblioteconmia,0.0,0.0,1.0
+sin dato,Softbol,Nivel Superior,ESCA Santo Tomás,Escuela Superior de Comercio y Administración Unidad Santo Tomás,,,
+sin dato,Softbol,Nivel Superior,ESCA Tepepan,Escuela Superior de Comercio y Administración Unidad Tepepan,,,
+sin dato,Softbol,Nivel Superior,ESE,Escuela Superior de Economía,,,
+sin dato,Softbol,Nivel Superior,EST,Escuela Superior de Turismo,0.0,0.0,1.0
